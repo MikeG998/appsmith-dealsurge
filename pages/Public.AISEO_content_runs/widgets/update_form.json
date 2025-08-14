@@ -1,0 +1,1019 @@
+{
+  "animateLoading": true,
+  "autoGenerateForm": true,
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#fff",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "0",
+  "bottomRow": 86,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "childStylesheet": {
+    "ARRAY": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "CHECKBOX": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+    },
+    "CURRENCY_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "DATEPICKER": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "EMAIL_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTILINE_TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTISELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "OBJECT": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "PASSWORD_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "PHONE_NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "RADIO_GROUP": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "SELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "SWITCH": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    }
+  },
+  "disabledWhenInvalid": true,
+  "displayName": "JSON Form",
+  "dynamicBindingPathList": [
+    {
+      "key": "schema.__root_schema__.defaultValue"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "schema.__root_schema__.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.cellBorderRadius"
+    },
+    {
+      "key": "title"
+    },
+    {
+      "key": "resetButtonStyles.buttonColor"
+    },
+    {
+      "key": "resetButtonStyles.borderRadius"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "submitButtonStyles.borderRadius"
+    },
+    {
+      "key": "submitButtonStyles.buttonColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.submittedAt.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.submittedAt.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.submittedAt.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.title.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.title.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.title.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.slug.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.slug.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.slug.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.description.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.description.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.description.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.targetWordCount.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.targetWordCount.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.targetWordCount.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.primaryKeyword.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.primaryKeyword.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.primaryKeyword.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.secondaryKeywords.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.secondaryKeywords.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.secondaryKeywords.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.overflowSecondaryKeywords.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.overflowSecondaryKeywords.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.overflowSecondaryKeywords.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.links.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.links.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.links.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.country.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.country.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.country.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.run_id.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.run_id.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.run_id.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.formMode.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.formMode.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.formMode.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.submittedAt.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.submittedAt.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.submittedAt.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Primary_Keyword.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Primary_Keyword.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Primary_Keyword.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Page_Description.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Page_Description.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Page_Description.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Target_Word_Count.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Target_Word_Count.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Target_Word_Count.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Secondary_Keywords.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Secondary_Keywords.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Secondary_Keywords.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Page_Title__include_primary_keyword_.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Page_Title__include_primary_keyword_.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Page_Title__include_primary_keyword_.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.cellBorderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.created_at.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.created_at.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.created_at.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.updated_at.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.updated_at.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.updated_at.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.wordsInTitle.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.wordsInTitle.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.wordsInTitle.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Words_in_title.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Words_in_title.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.Words_in_title.accentColor"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "schema.__root_schema__.children.date_of_birth.defaultValue"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "onSubmit"
+    },
+    {
+      "key": "schema.__root_schema__.children.submittedAt.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.raw.children.submittedAt.defaultValue"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onSubmit"
+    }
+  ],
+  "fieldLimitExceeded": false,
+  "fixedFooter": true,
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.6bacf7df.svg",
+  "isLoading": false,
+  "isVisible": "{{!!data_table.selectedRow.run_id}}",
+  "key": "h9l9ozr8op",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 39,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "onSubmit": "{{UpdateQuery.run(() => SelectQuery.run(), (error) => showAlert(`Error while updating resource!\\n ${error}`,'error'))}}",
+  "parentColumnSpace": 16.3125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetButtonLabel": "Reset",
+  "resetButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonVariant": "SECONDARY"
+  },
+  "rightColumn": 64,
+  "schema": {
+    "__root_schema__": {
+      "accessor": "__root_schema__",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none",
+      "children": {
+        "country": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "country",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.country))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "country",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Country",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "country",
+          "position": 9,
+          "sourceData": "gb"
+        },
+        "created_at": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "created_at",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.created_at))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "created_at",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Created At",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "created_at",
+          "position": 11,
+          "sourceData": "2025-08-12T17:56:59.873764Z"
+        },
+        "description": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "description",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.description))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "description",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Description",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "description",
+          "position": 3,
+          "sourceData": "This is one of the primary service pages for https://dealsurge.co\nOur web design and development service revolves all around lead generation, we create landing pages that convert with a key focus on core web vitals, speed and simplicity.\nWe build out landing pages in Astro for their excellent static generation, speed, seo and ease of use benefits.\nWe use React for forms and can integrate this into whatever we want.\nWe also have expertise in config and setup of CMS systems such as Sanity if the client requires. We can create user friendly and easy to use ways for clients to build their own site content.\nWe also have a keen focus on great conversion tracking. We have expertise in setting up GTM and GA4 along side proper server side tracking. We talked about this briefly in this page: https://dealsurge.co/services/ppc-management/"
+        },
+        "links": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "links",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "array",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.links))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Multiselect",
+          "identifier": "links",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Links",
+          "labelTextSize": "0.875rem",
+          "options": [
+            {
+              "label": "Blue",
+              "value": "BLUE"
+            },
+            {
+              "label": "Green",
+              "value": "GREEN"
+            },
+            {
+              "label": "Red",
+              "value": "RED"
+            }
+          ],
+          "originalIdentifier": "links",
+          "position": 8,
+          "serverSideFiltering": false,
+          "sourceData": [
+            "https://dealsurge.co",
+            "https://dealsurge.co/services/ppc-management/"
+          ]
+        },
+        "overflowSecondaryKeywords": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "overflowSecondaryKeywords",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "array",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.overflowSecondaryKeywords))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Multiselect",
+          "identifier": "overflowSecondaryKeywords",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Overflow Secondary Keywords",
+          "labelTextSize": "0.875rem",
+          "options": [
+            {
+              "label": "Blue",
+              "value": "BLUE"
+            },
+            {
+              "label": "Green",
+              "value": "GREEN"
+            },
+            {
+              "label": "Red",
+              "value": "RED"
+            }
+          ],
+          "originalIdentifier": "overflowSecondaryKeywords",
+          "position": 7,
+          "serverSideFiltering": false,
+          "sourceData": [
+            "astro cms integration",
+            "sanity image pipeline",
+            "sanity content modeling"
+          ]
+        },
+        "primaryKeyword": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "primaryKeyword",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.primaryKeyword))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "primaryKeyword",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Primary Keyword",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "primaryKeyword",
+          "position": 5,
+          "sourceData": "Website Design and Development Services"
+        },
+        "raw": {
+          "accessor": "raw",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "cellBorderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "cellBoxShadow": "none",
+          "children": {
+            "Page_Description": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "Page Description",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw[\"Page Description\"]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "Page_Description",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Page Description",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "Page Description",
+              "position": 4,
+              "sourceData": "This is one of the primary service pages for https://dealsurge.co\r\nOur web design and development service revolves all around lead generation, we create landing pages that convert with a key focus on core web vitals, speed and simplicity.\r\nWe build out landing pages in Astro for their excellent static generation, speed, seo and ease of use benefits.\r\nWe use React for forms and can integrate this into whatever we want.\r\nWe also have expertise in config and setup of CMS systems such as Sanity if the client requires. We can create user friendly and easy to use ways for clients to build their own site content.\r\nWe also have a keen focus on great conversion tracking. We have expertise in setting up GTM and GA4 along side proper server side tracking. We talked about this briefly in this page: https://dealsurge.co/services/ppc-management/"
+            },
+            "Page_Title__include_primary_keyword_": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "Page Title (include primary keyword)",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw[\"Page Title (include primary keyword)\"]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "Page_Title__include_primary_keyword_",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Page Title Include Primary Keyword",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "Page Title (include primary keyword)",
+              "position": 7,
+              "sourceData": "Website Design and Development Services"
+            },
+            "Primary_Keyword": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "Primary Keyword",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw[\"Primary Keyword\"]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "Primary_Keyword",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Primary Keyword",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "Primary Keyword",
+              "position": 3,
+              "sourceData": "Website Design and Development Services"
+            },
+            "Secondary_Keywords": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "Secondary Keywords",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw[\"Secondary Keywords\"]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "Secondary_Keywords",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Secondary Keywords",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "Secondary Keywords",
+              "position": 6,
+              "sourceData": "web development services\r\n\r\nwebsite development company\r\n\r\nweb design and development\r\n\r\nwebsite redesign\r\n\r\nreact hook form\r\n\r\nwebsite development service\r\n\r\nfreelance developer\r\n\r\nwebsite strategy\r\n\r\nseo web development\r\n\r\nstartup website design\r\n\r\nseo-friendly web design\r\n\r\npage speed optimization\r\n\r\ncore web vitals optimization\r\n\r\ngoogle analytics agency\r\n\r\nastro static site generator\r\n\r\nastro cms integration\r\n\r\nsanity image pipeline\r\n\r\nsanity content modeling"
+            },
+            "Target_Word_Count": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "Target Word Count",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "number",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw[\"Target Word Count\"]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Number Input",
+              "iconAlign": "left",
+              "identifier": "Target_Word_Count",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Target Word Count",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "Target Word Count",
+              "position": 5,
+              "sourceData": 2000
+            },
+            "Words_in_title": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "Words in title",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw[\"Words in title\"]))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "Words_in_title",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Words In Title",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "Words in title",
+              "position": 8,
+              "sourceData": ""
+            },
+            "formMode": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "formMode",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw.formMode))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "formMode",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Form Mode",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "formMode",
+              "position": 1,
+              "sourceData": "test"
+            },
+            "run_id": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "run_id",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "dataType": "string",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw.run_id))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Text Input",
+              "iconAlign": "left",
+              "identifier": "run_id",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isSpellCheck": false,
+              "isVisible": true,
+              "label": "Run Id",
+              "labelTextSize": "0.875rem",
+              "originalIdentifier": "run_id",
+              "position": 0,
+              "sourceData": "8e44757b-5279-4e7f-9b99-d5a3594db232"
+            },
+            "submittedAt": {
+              "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "accessor": "submittedAt",
+              "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "boxShadow": "none",
+              "children": {},
+              "closeOnSelection": false,
+              "convertToISO": false,
+              "dataType": "string",
+              "dateFormat": "YYYY-MM-DDTHH:mm:ss.sssZ",
+              "defaultValue": "{{((sourceData, formData, fieldState) => (moment(sourceData.raw.submittedAt, \"YYYY-MM-DDTHH:mm:ss.sssZ\").format(\"YYYY-MM-DDTHH:mm:ss.sssZ\")))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+              "fieldType": "Datepicker",
+              "identifier": "submittedAt",
+              "isCustomField": false,
+              "isDisabled": false,
+              "isRequired": false,
+              "isVisible": true,
+              "label": "Submitted At",
+              "labelTextSize": "0.875rem",
+              "maxDate": "2121-12-31T18:29:00.000Z",
+              "minDate": "1920-12-31T18:30:00.000Z",
+              "originalIdentifier": "submittedAt",
+              "position": 2,
+              "shortcuts": false,
+              "sourceData": "2025-08-12T08:27:30.419-04:00",
+              "timePrecision": "minute"
+            }
+          },
+          "dataType": "object",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.raw))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Object",
+          "identifier": "raw",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Raw",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "raw",
+          "position": 10,
+          "sourceData": {
+            "Page Description": "This is one of the primary service pages for https://dealsurge.co\r\nOur web design and development service revolves all around lead generation, we create landing pages that convert with a key focus on core web vitals, speed and simplicity.\r\nWe build out landing pages in Astro for their excellent static generation, speed, seo and ease of use benefits.\r\nWe use React for forms and can integrate this into whatever we want.\r\nWe also have expertise in config and setup of CMS systems such as Sanity if the client requires. We can create user friendly and easy to use ways for clients to build their own site content.\r\nWe also have a keen focus on great conversion tracking. We have expertise in setting up GTM and GA4 along side proper server side tracking. We talked about this briefly in this page: https://dealsurge.co/services/ppc-management/",
+            "Page Title (include primary keyword)": "Website Design and Development Services",
+            "Primary Keyword": "Website Design and Development Services",
+            "Secondary Keywords": "web development services\r\n\r\nwebsite development company\r\n\r\nweb design and development\r\n\r\nwebsite redesign\r\n\r\nreact hook form\r\n\r\nwebsite development service\r\n\r\nfreelance developer\r\n\r\nwebsite strategy\r\n\r\nseo web development\r\n\r\nstartup website design\r\n\r\nseo-friendly web design\r\n\r\npage speed optimization\r\n\r\ncore web vitals optimization\r\n\r\ngoogle analytics agency\r\n\r\nastro static site generator\r\n\r\nastro cms integration\r\n\r\nsanity image pipeline\r\n\r\nsanity content modeling",
+            "Target Word Count": 2000,
+            "formMode": "test",
+            "run_id": "8e44757b-5279-4e7f-9b99-d5a3594db232",
+            "submittedAt": "2025-08-12T08:27:30.419-04:00"
+          }
+        },
+        "secondaryKeywords": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "secondaryKeywords",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "array",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.secondaryKeywords))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Multiselect",
+          "identifier": "secondaryKeywords",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isFilterable": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Secondary Keywords",
+          "labelTextSize": "0.875rem",
+          "options": [
+            {
+              "label": "Blue",
+              "value": "BLUE"
+            },
+            {
+              "label": "Green",
+              "value": "GREEN"
+            },
+            {
+              "label": "Red",
+              "value": "RED"
+            }
+          ],
+          "originalIdentifier": "secondaryKeywords",
+          "position": 6,
+          "serverSideFiltering": false,
+          "sourceData": [
+            "web development services",
+            "website development company",
+            "web design and development",
+            "website redesign",
+            "react hook form",
+            "website development service",
+            "freelance developer",
+            "website strategy",
+            "seo web development",
+            "startup website design",
+            "seo-friendly web design",
+            "page speed optimization",
+            "core web vitals optimization",
+            "google analytics agency",
+            "astro static site generator"
+          ]
+        },
+        "slug": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "slug",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.slug))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "slug",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Slug",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "slug",
+          "position": 2,
+          "sourceData": "website-design-and-development-services"
+        },
+        "submittedAt": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "submittedAt",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "closeOnSelection": false,
+          "convertToISO": false,
+          "dataType": "string",
+          "dateFormat": "YYYY-MM-DDTHH:mm:ss.sssZ",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (moment(sourceData.submittedAt, \"YYYY-MM-DDTHH:mm:ss.sssZ\").format(\"YYYY-MM-DDTHH:mm:ss.sssZ\")))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Datepicker",
+          "identifier": "submittedAt",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Submitted At",
+          "labelTextSize": "0.875rem",
+          "maxDate": "2121-12-31T18:29:00.000Z",
+          "minDate": "1920-12-31T18:30:00.000Z",
+          "originalIdentifier": "submittedAt",
+          "position": 0,
+          "shortcuts": false,
+          "sourceData": "2025-08-12T12:27:30.419Z",
+          "timePrecision": "minute"
+        },
+        "targetWordCount": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "targetWordCount",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "number",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.targetWordCount))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "targetWordCount",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Target Word Count",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "targetWordCount",
+          "position": 4,
+          "sourceData": 2000
+        },
+        "title": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "title",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.title))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "title",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Title",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "title",
+          "position": 1,
+          "sourceData": "Website Design and Development Services"
+        },
+        "updated_at": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "updated_at",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.updated_at))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "updated_at",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Updated At",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "updated_at",
+          "position": 12,
+          "sourceData": "2025-08-12T17:56:59.873764Z"
+        },
+        "wordsInTitle": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "accessor": "wordsInTitle",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.wordsInTitle))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "wordsInTitle",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Words In Title",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "wordsInTitle",
+          "position": 13,
+          "sourceData": null
+        }
+      },
+      "dataType": "object",
+      "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData))(update_form.sourceData, update_form.formData, update_form.fieldState)}}",
+      "fieldType": "Object",
+      "identifier": "__root_schema__",
+      "isCustomField": false,
+      "isDisabled": false,
+      "isRequired": false,
+      "isVisible": true,
+      "label": "",
+      "labelTextSize": "0.875rem",
+      "originalIdentifier": "__root_schema__",
+      "position": -1,
+      "sourceData": {
+        "col1": 5,
+        "col2": "skill B",
+        "col3": 9,
+        "col4": true
+      }
+    }
+  },
+  "scrollContents": true,
+  "showReset": true,
+  "sourceData": "{{_.omit(data_table.selectedRow, \"customColumn1\", \"__originalIndex__\", \"run_id\")}}",
+  "submitButtonLabel": "Update",
+  "submitButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonVariant": "PRIMARY"
+  },
+  "title": "Update Row run_id: {{data_table.selectedRow.run_id}}",
+  "topRow": 0,
+  "type": "JSON_FORM_WIDGET",
+  "version": 1,
+  "widgetId": "y5cjzuxnb3",
+  "widgetName": "update_form"
+}

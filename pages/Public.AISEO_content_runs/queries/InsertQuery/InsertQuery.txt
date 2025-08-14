@@ -1,0 +1,28 @@
+INSERT INTO public."AISEO_content_runs" (
+	"run_id",
+	"title",
+	"submittedAt",
+	"slug",
+	"description",
+	"targetWordCount",
+	"primaryKeyword",
+	"secondaryKeywords",
+	"overflowSecondaryKeywords",
+	"links",
+	"country",
+	"raw"
+)
+VALUES (
+	'{{insert_form.formData.run_id}}',
+	'{{insert_form.formData.title}}',
+	'{{insert_form.formData.submittedAt}}',
+	'{{insert_form.formData.slug}}',
+	'{{insert_form.formData.description}}',
+	'{{insert_form.formData.targetWordCount}}',
+	'{{insert_form.formData.primaryKeyword}}',
+	'{{insert_form.formData.secondaryKeywords}}',
+	'{{insert_form.formData.overflowSecondaryKeywords}}',
+	'{{insert_form.formData.links}}',
+	'{{insert_form.formData.country}}',
+	'{{insert_form.formData.raw}}'
+);

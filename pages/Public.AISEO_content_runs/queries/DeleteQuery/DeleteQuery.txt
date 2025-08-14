@@ -1,0 +1,2 @@
+DELETE FROM public."AISEO_content_runs"
+  WHERE "run_id" = {{data_table.triggeredRow.run_id}};

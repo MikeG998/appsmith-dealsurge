@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.AISEO_competitor_pages where sourceUrl ilike '%{{Table1.searchText}}%';

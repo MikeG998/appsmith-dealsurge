@@ -1,0 +1,15 @@
+insert into public."AISEO_content_runs"
+  (run_id, "targetWordCount", "primaryKeyword", "secondaryKeywords", "description")
+values
+(
+  gen_random_uuid(),                           -- requires pgcrypto (enabled by default on Supabase)
+  {{ WordCountInput.text }}::int,
+  {{ PrimaryInput.text }},
+  array(
+    select btrim(x)
+    from unnest(string_to_array({{ SecondaryTextarea.text }}, ',')) as x
+    where btrim(x) <> ''
+  ),                                           -- comma‑separated → text[]
+  {{ DescriptionTextarea.text }}
+)
+returning run_id;

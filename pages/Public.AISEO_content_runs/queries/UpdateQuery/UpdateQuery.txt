@@ -1,0 +1,13 @@
+UPDATE public."AISEO_content_runs" SET
+		"title" = '{{update_form.fieldState.title.isVisible ? update_form.formData.title : update_form.sourceData.title}}',
+		"submittedAt" = '{{update_form.fieldState.submittedAt.isVisible ? update_form.formData.submittedAt : update_form.sourceData.submittedAt}}',
+    "slug" = '{{update_form.fieldState.slug.isVisible ? update_form.formData.slug : update_form.sourceData.slug}}',
+		"description" = '{{update_form.fieldState.description.isVisible ? update_form.formData.description : update_form.sourceData.description}}',
+		"targetWordCount" = '{{update_form.fieldState.targetWordCount.isVisible ? update_form.formData.targetWordCount : update_form.sourceData.targetWordCount}}',
+		"primaryKeyword" = '{{update_form.fieldState.primaryKeyword.isVisible ? update_form.formData.primaryKeyword : update_form.sourceData.primaryKeyword}}',
+		"secondaryKeywords" = '{{update_form.fieldState.secondaryKeywords.isVisible ? update_form.formData.secondaryKeywords : update_form.sourceData.secondaryKeywords}}',
+		"overflowSecondaryKeywords" = '{{update_form.fieldState.overflowSecondaryKeywords.isVisible ? update_form.formData.overflowSecondaryKeywords : update_form.sourceData.overflowSecondaryKeywords}}',
+		"links" = '{{update_form.fieldState.links.isVisible ? update_form.formData.links : update_form.sourceData.links}}',
+		"country" = '{{update_form.fieldState.country.isVisible ? update_form.formData.country : update_form.sourceData.country}}',
+		"raw" = '{{update_form.fieldState.raw.isVisible ? update_form.formData.raw : update_form.sourceData.raw}}'
+	WHERE "run_id" = {{data_table.selectedRow.run_id}};

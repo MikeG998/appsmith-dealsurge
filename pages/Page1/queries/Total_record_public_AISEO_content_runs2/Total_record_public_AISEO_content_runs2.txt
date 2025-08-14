@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.AISEO_content_runs where title ilike '%{{Table1.searchText}}%';
